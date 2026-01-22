@@ -1,0 +1,7 @@
+{
+  "name": "Coffea Intelligence",
+  "description": "A futuristic, AI-powered assistant for coffee plantation management, disease identification, and bean quality analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
